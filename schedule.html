@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schedule — NBBA</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    .schedule-filters { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:28px; }
+    .filter-btn { padding:7px 16px; border-radius:3px; font-size:12px; font-weight:700; letter-spacing:1px; text-transform:uppercase; cursor:pointer; border:1px solid var(--border); background:var(--bg-card); color:var(--text-secondary); transition:all 0.2s; }
+    .filter-btn:hover, .filter-btn.active { background:var(--accent-gold); color:var(--bg-dark); border-color:var(--accent-gold); }
+    .filter-btn.classic { border-color:var(--classic-color); }
+    .filter-btn.classic.active, .filter-btn.classic:hover { background:var(--classic-color); color:#fff; border-color:var(--classic-color); }
+    .filter-btn.light { border-color:var(--light-color); }
+    .filter-btn.light.active, .filter-btn.light:hover { background:var(--light-color); color:#fff; }
+    .filter-btn.stone { border-color:var(--stone-color); }
+    .filter-btn.stone.active, .filter-btn.stone:hover { background:var(--stone-color); color:#fff; }
+    .filter-btn.death { border-color:var(--death-color); }
+    .filter-btn.death.active, .filter-btn.death:hover { background:var(--death-color); color:#fff; }
+    .filter-btn.jester { border-color:var(--jester-color); }
+    .filter-btn.jester.active, .filter-btn.jester:hover { background:var(--jester-color); color:#fff; }
+    .filter-btn.vile { border-color:var(--vile-color); }
+    .filter-btn.vile.active, .filter-btn.vile:hover { background:var(--vile-color); color:#fff; }
+    .game-type-badge { display:inline-block; font-size:9px; font-weight:700; letter-spacing:1px; text-transform:uppercase; padding:2px 6px; border-radius:2px; margin-left:8px; }
+    .type-division { background:rgba(200,160,48,0.15); color:var(--accent-gold); }
+    .type-inter { background:rgba(90,176,208,0.15); color:var(--light-color); }
+    .season-structure { background:var(--bg-card); border:1px solid var(--border); border-radius:6px; padding:24px; margin-bottom:32px; display:grid; grid-template-columns: repeat(4,1fr); gap:20px; }
+    .struct-item { text-align:center; }
+    .struct-num { font-size:36px; font-weight:900; color:var(--accent-gold); }
+    .struct-label { font-size:11px; color:var(--text-muted); text-transform:uppercase; letter-spacing:1px; }
+  </style>
+</head>
+<body>
+
+<div class="ticker-banner">
+  <div class="ticker-label">NBBA SCHEDULE</div>
+  <div class="ticker-content">
+    <span class="ticker-item">13 REGULAR SEASON GAMES PER TEAM <span>•</span></span>
+    <span class="ticker-item">8 INTRA-DIVISION · 5 INTER-DIVISION <span>•</span></span>
+    <span class="ticker-item">PLAYOFFS: 6 DIVISION WINNERS + 2 WILDCARDS <span>•</span></span>
+    <span class="ticker-item">INTER-DIVISION PAIRINGS THIS SEASON: Classic ↔ Light · Stone ↔ Death · Jester ↔ Vile <span>•</span></span>
+  </div>
+</div>
+
+<nav class="main-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-shield">N</div>
+      <div class="nav-logo-text">
+        <span class="league-name">NBBA</span>
+        <span class="league-sub">New Blood Bowl Alliance</span>
+      </div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="teams.html">Teams</a></li>
+      <li><a href="schedule.html" class="active">Schedule</a></li>
+      <li><a href="standings.html">Standings</a></li>
+      <li><a href="divisions.html">Divisions</a></li>
+      <li><a href="lore.html">Lore</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> <span>›</span> Schedule</div>
+    <h1>Season 1 <span class="text-gold">Schedule</span></h1>
+    <p>13 regular season weeks, then playoffs. Every match matters. Some more than others — and some more than the players' continued existence.</p>
+  </div>
+</div>
+
+<main>
+  <div class="container" style="padding-top:36px; padding-bottom:60px;">
+
+    <!-- Season structure -->
+    <div class="season-structure">
+      <div class="struct-item">
+        <div class="struct-num">13</div>
+        <div class="struct-label">Regular Season Weeks</div>
+      </div>
+      <div class="struct-item">
+        <div class="struct-num">8</div>
+        <div class="struct-label">Intra-Division Games</div>
+      </div>
+      <div class="struct-item">
+        <div class="struct-num">5</div>
+        <div class="struct-label">Inter-Division Games</div>
+      </div>
+      <div class="struct-item">
+        <div class="struct-num">8</div>
+        <div class="struct-label">Playoff Berths</div>
+      </div>
+    </div>
+
+    <!-- Division pairings -->
+    <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:6px;padding:20px;margin-bottom:28px;">
+      <h3 style="font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:var(--text-muted);margin-bottom:14px;">Season 1 — Inter-Division Pairings</h3>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;">
+        <div style="display:flex;align-items:center;gap:10px;background:var(--bg-dark);padding:10px 16px;border-radius:4px;">
+          <span style="color:var(--classic-color);font-weight:700;font-size:13px;">CLASSIC</span>
+          <span style="color:var(--text-muted);">↔</span>
+          <span style="color:var(--light-color);font-weight:700;font-size:13px;">LIGHT</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px;background:var(--bg-dark);padding:10px 16px;border-radius:4px;">
+          <span style="color:var(--stone-color);font-weight:700;font-size:13px;">STONE</span>
+          <span style="color:var(--text-muted);">↔</span>
+          <span style="color:var(--death-color);font-weight:700;font-size:13px;">DEATH</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px;background:var(--bg-dark);padding:10px 16px;border-radius:4px;">
+          <span style="color:var(--jester-color);font-weight:700;font-size:13px;">JESTER</span>
+          <span style="color:var(--text-muted);">↔</span>
+          <span style="color:var(--vile-color);font-weight:700;font-size:13px;">VILE</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Weeks 1–3 (division games) -->
+
+    <div id="week1" class="schedule-week">
+      <div class="schedule-week-header">
+        <h3>Week 1 — Opening Round</h3>
+        <span style="font-size:12px;color:var(--text-muted);">Division Games</span>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">Altdorf Falcons</span><span class="sched-team-race">Old World Alliance</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--classic-color);">Classic</div></div>
+        <div class="sched-team"><span class="sched-team-name">New Norn Giants</span><span class="sched-team-race">Dwarf</span></div>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">Bilbali Bengals</span><span class="sched-team-race">Human</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--classic-color);">Classic</div></div>
+        <div class="sched-team"><span class="sched-team-name">Clevehand Browns</span><span class="sched-team-race">Orc</span></div>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">Amazonia Cardiacs</span><span class="sched-team-race">Amazon</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--light-color);">Light</div></div>
+        <div class="sched-team"><span class="sched-team-name">Phil Ad Elfia Eagles</span><span class="sched-team-race">Wood Elf</span></div>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">Tiranoc Titans</span><span class="sched-team-race">High Elf</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--light-color);">Light</div></div>
+        <div class="sched-team"><span class="sched-team-name">Los Anguille Chargers</span><span class="sched-team-race">Bretonnian</span></div>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">Badland Raiders</span><span class="sched-team-race">Black Orc</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--stone-color);">Stone</div></div>
+        <div class="sched-team"><span class="sched-team-name">Buffalo Kills</span><span class="sched-team-race">Chaos Chosen</span></div>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">Midfjord Vikings</span><span class="sched-team-race">Norse</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--stone-color);">Stone</div></div>
+        <div class="sched-team"><span class="sched-team-name">New Goreleans Taints</span><span class="sched-team-race">Khorne</span></div>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">Bonyshore Gravens</span><span class="sched-team-race">Necromantic</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--death-color);">Death</div></div>
+        <div class="sched-team"><span class="sched-team-name">Delver Bone Co.</span><span class="sched-team-race">Undead</span></div>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">Ne-Hek-Ro Bairns</span><span class="sched-team-race">Tomb Kings</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--death-color);">Death</div></div>
+        <div class="sched-team"><span class="sched-team-name">Green Bay Pukers</span><span class="sched-team-race">Nurgle</span></div>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">Hobbiton Gourmanders</span><span class="sched-team-race">Halfling</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--jester-color);">Jester</div></div>
+        <div class="sched-team"><span class="sched-team-name">Deathrok Liers</span><span class="sched-team-race">Goblin</span></div>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">Gristle City Chiefs</span><span class="sched-team-race">Ogre</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--jester-color);">Jester</div></div>
+        <div class="sched-team"><span class="sched-team-name">U-Stone Oilers</span><span class="sched-team-race">Snotling</span></div>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">Maiming Dolphins</span><span class="sched-team-race">Dark Elf</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--vile-color);">Vile</div></div>
+        <div class="sched-team"><span class="sched-team-name">New Estalia Ratriots</span><span class="sched-team-race">Skaven</span></div>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">Dark Land Cowboys</span><span class="sched-team-race">Chaos Dwarf</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--vile-color);">Vile</div></div>
+        <div class="sched-team"><span class="sched-team-name">Sartosa Shearhawks</span><span class="sched-team-race">Chaos Renegades</span></div>
+      </div>
+    </div>
+
+    <div id="week2" class="schedule-week">
+      <div class="schedule-week-header">
+        <h3>Week 2 — Division Round</h3>
+        <span style="font-size:12px;color:var(--text-muted);">Division Games</span>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">St Lauria Glams</span><span class="sched-team-race">Elven Union</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--classic-color);">Classic</div></div>
+        <div class="sched-team"><span class="sched-team-name">Altdorf Falcons</span><span class="sched-team-race">Old World Alliance</span></div>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">New Norn Giants</span><span class="sched-team-race">Dwarf</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--classic-color);">Classic</div></div>
+        <div class="sched-team"><span class="sched-team-name">Bilbali Bengals</span><span class="sched-team-race">Human</span></div>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">Tilean Bay Buccaneers</span><span class="sched-team-race">Imperial Nobility</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--light-color);">Light</div></div>
+        <div class="sched-team"><span class="sched-team-name">Tiranoc Titans</span><span class="sched-team-race">High Elf</span></div>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">Hzzz-Town Hexoatls</span><span class="sched-team-race">Lizardmen</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--stone-color);">Stone</div></div>
+        <div class="sched-team"><span class="sched-team-name">Midfjord Vikings</span><span class="sched-team-race">Norse</span></div>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">San Fangsisco Bloody Diners</span><span class="sched-team-race">Vampire</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--death-color);">Death</div></div>
+        <div class="sched-team"><span class="sched-team-name">Ne-Hek-Ro Bairns</span><span class="sched-team-race">Tomb Kings</span></div>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">Chlorophyllia Planters</span><span class="sched-team-race">Gnome</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--jester-color);">Jester</div></div>
+        <div class="sched-team"><span class="sched-team-name">Gristle City Chiefs</span><span class="sched-team-race">Ogre</span></div>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">Peak 8 Stealers</span><span class="sched-team-race">Underworld</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--vile-color);">Vile</div></div>
+        <div class="sched-team"><span class="sched-team-name">Dark Land Cowboys</span><span class="sched-team-race">Chaos Dwarf</span></div>
+      </div>
+    </div>
+
+    <div id="week3" class="schedule-week">
+      <div class="schedule-week-header">
+        <h3>Week 3 — Division Round</h3>
+        <span style="font-size:12px;color:var(--text-muted);">Division Games</span>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">Clevehand Browns</span><span class="sched-team-race">Orc</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--classic-color);">Classic</div></div>
+        <div class="sched-team"><span class="sched-team-name">St Lauria Glams</span><span class="sched-team-race">Elven Union</span></div>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">Phil Ad Elfia Eagles</span><span class="sched-team-race">Wood Elf</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--light-color);">Light</div></div>
+        <div class="sched-team"><span class="sched-team-name">Tilean Bay Buccaneers</span><span class="sched-team-race">Imperial Nobility</span></div>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">New Goreleans Taints</span><span class="sched-team-race">Khorne</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--stone-color);">Stone</div></div>
+        <div class="sched-team"><span class="sched-team-name">Hzzz-Town Hexoatls</span><span class="sched-team-race">Lizardmen</span></div>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">Delver Bone Co.</span><span class="sched-team-race">Undead</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--death-color);">Death</div></div>
+        <div class="sched-team"><span class="sched-team-name">San Fangsisco Bloody Diners</span><span class="sched-team-race">Vampire</span></div>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">U-Stone Oilers</span><span class="sched-team-race">Snotling</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--jester-color);">Jester</div></div>
+        <div class="sched-team"><span class="sched-team-name">Chlorophyllia Planters</span><span class="sched-team-race">Gnome</span></div>
+      </div>
+      <div class="schedule-game">
+        <div class="sched-team away"><span class="sched-team-name">Sartosa Shearhawks</span><span class="sched-team-race">Chaos Renegades</span></div>
+        <div class="sched-vs">vs<div class="sched-division-tag" style="color:var(--vile-color);">Vile</div></div>
+        <div class="sched-team"><span class="sched-team-name">Maiming Dolphins</span><span class="sched-team-race">Dark Elf</span></div>
+      </div>
+    </div>
+
+    <!-- Weeks 4-8 abbreviated -->
+    <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:6px;padding:20px;margin-bottom:16px;text-align:center;color:var(--text-muted);">
+      <p style="font-size:13px;">Weeks 4–8 continue the intra-division round (home &amp; away for all 4 rivals). Full game-by-game details to be published after each week's fixtures are confirmed.</p>
+    </div>
+
+    <!-- Inter-division weeks 9-13 -->
+    <div id="week9" class="schedule-week">
+      <div class="schedule-week-header">
+        <h3>Weeks 9–13 — Inter-Division Round</h3>
+        <span style="font-size:12px;color:var(--light-color);">Cross-Division Fixtures</span>
+      </div>
+      <div style="padding:14px 20px;color:var(--text-secondary);font-size:13px;border-bottom:1px solid rgba(51,51,69,0.4);">
+        <strong style="color:var(--classic-color);">Classic</strong> meets <strong style="color:var(--light-color);">Light</strong> — each Classic team plays all 5 Light teams once. Neutral venues. League-selected locations.
+      </div>
+      <div style="padding:14px 20px;color:var(--text-secondary);font-size:13px;border-bottom:1px solid rgba(51,51,69,0.4);">
+        <strong style="color:var(--stone-color);">Stone</strong> meets <strong style="color:var(--death-color);">Death</strong> — maximum brutality vs maximum endurance. Results unpredictable. Survival not guaranteed.
+      </div>
+      <div style="padding:14px 20px;color:var(--text-secondary);font-size:13px;">
+        <strong style="color:var(--jester-color);">Jester</strong> meets <strong style="color:var(--vile-color);">Vile</strong> — the league's most chaotic matchups. Referees bring extra padding. Fans bring snacks and regrets.
+      </div>
+    </div>
+
+    <!-- PLAYOFFS -->
+    <div id="playoffs" style="margin-top:40px;">
+      <div class="section-header">
+        <h2 class="section-title">The <span class="accent">Playoffs</span></h2>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;">
+        <div class="schedule-week">
+          <div class="schedule-week-header">
+            <h3>Wild Card Round</h3>
+            <span style="font-size:12px;color:var(--text-muted);">Best 2 runners-up</span>
+          </div>
+          <div class="schedule-game">
+            <div class="sched-team away"><span class="sched-team-name">Wildcard #1</span><span class="sched-team-race">TBD</span></div>
+            <div class="sched-vs">vs</div>
+            <div class="sched-team"><span class="sched-team-name">Wildcard #2</span><span class="sched-team-race">TBD</span></div>
+          </div>
+        </div>
+        <div class="schedule-week">
+          <div class="schedule-week-header">
+            <h3>Division Playoffs</h3>
+            <span style="font-size:12px;color:var(--text-muted);">6 division champions</span>
+          </div>
+          <div class="schedule-game">
+            <div class="sched-team away"><span class="sched-team-name">Division Champion</span><span class="sched-team-race">TBD</span></div>
+            <div class="sched-vs">vs</div>
+            <div class="sched-team"><span class="sched-team-name">Wild Card Winner</span><span class="sched-team-race">TBD</span></div>
+          </div>
+          <div class="schedule-game">
+            <div class="sched-team away"><span class="sched-team-name">Division Champion</span><span class="sched-team-race">TBD</span></div>
+            <div class="sched-vs">vs</div>
+            <div class="sched-team"><span class="sched-team-name">Division Champion</span><span class="sched-team-race">TBD</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+        <div class="schedule-week">
+          <div class="schedule-week-header" style="background:linear-gradient(90deg,var(--bg-dark),rgba(200,160,48,0.1));">
+            <h3>Conference Finals</h3>
+          </div>
+          <div class="schedule-game">
+            <div class="sched-team away"><span class="sched-team-name">Semi-Finalist</span><span class="sched-team-race">TBD</span></div>
+            <div class="sched-vs">vs</div>
+            <div class="sched-team"><span class="sched-team-name">Semi-Finalist</span><span class="sched-team-race">TBD</span></div>
+          </div>
+        </div>
+
+        <div class="schedule-week" style="border:2px solid var(--accent-gold);">
+          <div class="schedule-week-header" style="background:linear-gradient(90deg,var(--bg-dark),rgba(200,160,48,0.2));">
+            <h3 style="color:var(--accent-gold);">⚔ NBBA FINALS ⚔</h3>
+            <span style="font-size:12px;color:var(--accent-gold);">The Blood Bowl Championship</span>
+          </div>
+          <div class="schedule-game">
+            <div class="sched-team away"><span class="sched-team-name">Conference Champion</span><span class="sched-team-race">TBD</span></div>
+            <div class="sched-vs" style="color:var(--accent-gold);font-size:16px;">VS</div>
+            <div class="sched-team"><span class="sched-team-name">Conference Champion</span><span class="sched-team-race">TBD</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<footer class="main-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© Season 1 — New Blood Bowl Alliance</span>
+      <span><a href="index.html">Home</a> · <a href="teams.html">Teams</a> · <a href="standings.html">Standings</a> · <a href="lore.html">Lore</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NBBA — New Blood Bowl Alliance</title>
+  <meta name="description" content="The official home of the New Blood Bowl Alliance — six divisions, thirty teams, infinite carnage.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;900&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- TICKER -->
+<div class="ticker-banner">
+  <div class="ticker-label">NBBA LIVE</div>
+  <div class="ticker-content">
+    <span class="ticker-item">SEASON 1 SCHEDULE ANNOUNCED <span>•</span></span>
+    <span class="ticker-item">ALTDORF FALCONS — Empire's flagship franchise unveiled <span>•</span></span>
+    <span class="ticker-item">GREEN BAY PUKERS remote ownership confirmed: laptop attending all games <span>•</span></span>
+    <span class="ticker-item">DEATH DIVISION: undead travel exemptions still under review <span>•</span></span>
+    <span class="ticker-item">JESTER DIVISION — Gristle City Chiefs insist they are a "small team" <span>•</span></span>
+    <span class="ticker-item">VILE DIVISION insurance premiums reportedly highest in league history <span>•</span></span>
+    <span class="ticker-item">COMBINE COMPLETE — all 30 franchises assigned, locks on exit doors released <span>•</span></span>
+    <span class="ticker-item">STEVIL STABBALL named NBBA Head of Entertainment — Helmut Quince unavailable for comment <span>•</span></span>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="main-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-shield">N</div>
+      <div class="nav-logo-text">
+        <span class="league-name">NBBA</span>
+        <span class="league-sub">New Blood Bowl Alliance</span>
+      </div>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li>
+        <a href="teams.html">Teams ▾</a>
+        <div class="dropdown">
+          <div class="div-header">Classic Division</div>
+          <a href="teams/altdorf-falcons.html">Altdorf Falcons</a>
+          <a href="teams/bilbali-bengals.html">Bilbali Bengals</a>
+          <a href="teams/clevehand-browns.html">Clevehand Browns</a>
+          <a href="teams/st-lauria-glams.html">St Lauria Glams</a>
+          <a href="teams/new-norn-giants.html">New Norn Giants</a>
+          <div class="div-header">Light Division</div>
+          <a href="teams/phil-eagles.html">Phil Ad Elfia Eagles</a>
+          <a href="teams/tiranoc-titans.html">Tiranoc Titans</a>
+          <a href="teams/amazonia-cardiacs.html">Amazonia Cardiacs</a>
+          <a href="teams/tilean-buccaneers.html">Tilean Bay Buccaneers</a>
+          <a href="teams/los-chargers.html">Los Anguille Chargers</a>
+          <div class="div-header">Stone Division</div>
+          <a href="teams/badland-raiders.html">Badland Raiders</a>
+          <a href="teams/hzzz-hexoatls.html">Hzzz-Town Hexoatls</a>
+          <a href="teams/buffalo-kills.html">Buffalo Kills</a>
+          <a href="teams/new-goreleans-taints.html">New Goreleans Taints</a>
+          <a href="teams/midfjord-vikings.html">Midfjord Vikings</a>
+          <div class="div-header">Death Division</div>
+          <a href="teams/bonyshore-gravens.html">Bonyshore Gravens</a>
+          <a href="teams/delver-bone.html">Delver Bone Co.</a>
+          <a href="teams/san-fangsisco.html">San Fangsisco Bloody Diners</a>
+          <a href="teams/nehekro-bairns.html">Ne-Hek-Ro Bairns</a>
+          <a href="teams/green-bay-pukers.html">Green Bay Pukers</a>
+          <div class="div-header">Jester Division</div>
+          <a href="teams/chloro-planters.html">Chlorophyllia Planters</a>
+          <a href="teams/gristle-chiefs.html">Gristle City Chiefs</a>
+          <a href="teams/hobbiton-gourmanders.html">Hobbiton Gourmanders</a>
+          <a href="teams/ustone-oilers.html">U-Stone Oilers</a>
+          <a href="teams/deathrok-liers.html">Deathrok Liers</a>
+          <div class="div-header">Vile Division</div>
+          <a href="teams/estalia-ratriots.html">New Estalia Ratriots</a>
+          <a href="teams/peak8-stealers.html">Peak 8 Stealers</a>
+          <a href="teams/maiming-dolphins.html">Maiming Dolphins</a>
+          <a href="teams/darkland-cowboys.html">Dark Land Cowboys</a>
+          <a href="teams/sartosa-shearhawks.html">Sartosa Shearhawks</a>
+        </div>
+      </li>
+      <li>
+        <a href="schedule.html">Schedule ▾</a>
+        <div class="dropdown">
+          <a href="schedule.html#week1">Week 1</a>
+          <a href="schedule.html#week2">Week 2</a>
+          <a href="schedule.html#week3">Week 3</a>
+          <a href="schedule.html#playoffs">Playoffs</a>
+        </div>
+      </li>
+      <li><a href="standings.html">Standings</a></li>
+      <li>
+        <a href="divisions.html">Divisions ▾</a>
+        <div class="dropdown">
+          <a href="divisions.html#classic">Classic Division</a>
+          <a href="divisions.html#light">Light Division</a>
+          <a href="divisions.html#stone">Stone Division</a>
+          <a href="divisions.html#death">Death Division</a>
+          <a href="divisions.html#jester">Jester Division</a>
+          <a href="divisions.html#vile">Vile Division</a>
+        </div>
+      </li>
+      <li><a href="lore.html">Lore</a></li>
+    </ul>
+
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-field-lines"></div>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-tag">Season 1 — Now Underway</div>
+      <h1 class="hero-title">
+        BLOOD BOWL.<br>
+        <span class="highlight">REBORN.</span>
+      </h1>
+      <p class="hero-subtitle">
+        "The old league was built around brands. Today a no-name program broke that in a single afternoon. Something had to be done."
+      </p>
+      <div class="hero-actions">
+        <a href="schedule.html" class="btn btn-primary">View Schedule</a>
+        <a href="lore.html" class="btn btn-outline">The Story</a>
+      </div>
+    </div>
+    <div class="hero-image-grid">
+      <div class="hero-img-main">
+        <img src="images/image29.png" alt="NBBA Action" loading="lazy">
+        <div class="hero-score-overlay">
+          <div class="score-teams">Season 1 — Underway</div>
+        </div>
+      </div>
+      <div class="hero-img-sm">
+        <img src="images/image50.png" alt="New Goreleans Taints" loading="lazy">
+      </div>
+      <div class="hero-img-sm">
+        <img src="images/image11.png" alt="Hzzz-Town Hexoatls" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCORES BAR -->
+<div class="scores-bar">
+  <div class="container">
+    <div class="scores-scroll">
+      <div class="score-card">
+        <div class="week-label">Season 1 · Classic Div</div>
+        <div class="score-row score-winner">
+          <div class="score-team"><span class="score-team-abbr">ALT</span></div>
+          <span class="score-num">—</span>
+        </div>
+        <div class="score-row">
+          <div class="score-team"><span class="score-team-abbr">BIL</span></div>
+          <span class="score-num">—</span>
+        </div>
+        <div class="score-status">Upcoming</div>
+      </div>
+      <div class="score-card">
+        <div class="week-label">Season 1 · Stone Div</div>
+        <div class="score-row score-winner">
+          <div class="score-team"><span class="score-team-abbr">BAD</span></div>
+          <span class="score-num">—</span>
+        </div>
+        <div class="score-row">
+          <div class="score-team"><span class="score-team-abbr">HZZ</span></div>
+          <span class="score-num">—</span>
+        </div>
+        <div class="score-status">Upcoming</div>
+      </div>
+      <div class="score-card">
+        <div class="week-label">Season 1 · Light Div</div>
+        <div class="score-row score-winner">
+          <div class="score-team"><span class="score-team-abbr">AMZ</span></div>
+          <span class="score-num">—</span>
+        </div>
+        <div class="score-row">
+          <div class="score-team"><span class="score-team-abbr">PHI</span></div>
+          <span class="score-num">—</span>
+        </div>
+        <div class="score-status">Upcoming</div>
+      </div>
+      <div class="score-card">
+        <div class="week-label">Season 1 · Death Div</div>
+        <div class="score-row score-winner">
+          <div class="score-team"><span class="score-team-abbr">BON</span></div>
+          <span class="score-num">—</span>
+        </div>
+        <div class="score-row">
+          <div class="score-team"><span class="score-team-abbr">DBC</span></div>
+          <span class="score-num">—</span>
+        </div>
+        <div class="score-status">Upcoming</div>
+      </div>
+      <div class="score-card">
+        <div class="week-label">Season 1 · Vile Div</div>
+        <div class="score-row score-winner">
+          <div class="score-team"><span class="score-team-abbr">MAD</span></div>
+          <span class="score-num">—</span>
+        </div>
+        <div class="score-row">
+          <div class="score-team"><span class="score-team-abbr">DLC</span></div>
+          <span class="score-num">—</span>
+        </div>
+        <div class="score-status">Upcoming</div>
+      </div>
+      <div class="score-card">
+        <div class="week-label">Season 1 · Jester Div</div>
+        <div class="score-row score-winner">
+          <div class="score-team"><span class="score-team-abbr">HBG</span></div>
+          <span class="score-num">—</span>
+        </div>
+        <div class="score-row">
+          <div class="score-team"><span class="score-team-abbr">DTL</span></div>
+          <span class="score-num">—</span>
+        </div>
+        <div class="score-status">Upcoming</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<main>
+
+  <!-- NEWS SECTION -->
+  <section class="page-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Latest <span class="accent">News</span></h2>
+        <a href="lore.html" class="section-link">All Stories →</a>
+      </div>
+      <div class="news-grid">
+
+        <!-- Featured Story -->
+        <div class="news-card featured">
+          <img class="news-card-img" src="images/image56.png" alt="A New Beginning" loading="lazy">
+          <div class="news-card-body">
+            <div class="news-tag">League Origin</div>
+            <h2 class="news-title">The End of the Old NAF — and the Birth of the NBBA</h2>
+            <p class="news-excerpt">
+              The stadium was still loud, but it was the wrong kind of loud. Not cheers. Not chants. Just that unsettled roar you get when a crowd can't decide if it's angry, thrilled, or about to be sick. The pitch—what's left of it—looks like someone hosted a butcher's convention and forgot to clean up. The Reikland Reavers are gone. A new age has begun.
+            </p>
+            <div class="news-meta">League Origins · The Combine</div>
+          </div>
+        </div>
+
+        <!-- Side Stories -->
+        <div class="news-card">
+          <img class="news-card-img" src="images/image13.png" alt="Altdorf Falcons" loading="lazy">
+          <div class="news-card-body">
+            <div class="news-tag">Classic Division</div>
+            <h3 class="news-title">Altdorf Falcons: The Empire's New Flagship</h3>
+            <p class="news-excerpt">Built by gold, ambition, and one halfling's culinary leverage. Meet the team designed to inherit the Reavers' spirit.</p>
+            <div class="news-meta">Team Profile · Altdorf Falcons</div>
+          </div>
+        </div>
+
+        <div class="news-card">
+          <img class="news-card-img" src="images/image38.png" alt="Amazonia Cardiacs" loading="lazy">
+          <div class="news-card-body">
+            <div class="news-tag">Light Division</div>
+            <h3 class="news-title">Amazonia Cardiacs: "We Prefer to Be Treated as Players"</h3>
+            <p class="news-excerpt">The Cardiacs were the most sought-after table at the Combine. Grace, discipline, and a zero-tolerance policy for treating them as ornaments.</p>
+            <div class="news-meta">Team Profile · Amazonia Cardiacs</div>
+          </div>
+        </div>
+
+        <div class="news-card">
+          <img class="news-card-img" src="images/image37.png" alt="Green Bay Pukers" loading="lazy">
+          <div class="news-card-body">
+            <div class="news-tag">Death Division</div>
+            <h3 class="news-title">Green Bay Pukers: League's First Remote Franchise</h3>
+            <p class="news-excerpt">Owner Beren Kroll attends all matches via laptop. The laptop has been placed in the Death Division. Every table it approaches empties within seconds.</p>
+            <div class="news-meta">Team Profile · Green Bay Pukers</div>
+          </div>
+        </div>
+
+        <div class="news-card">
+          <img class="news-card-img" src="images/image46.png" alt="Phil Ad Elfia Eagles" loading="lazy">
+          <div class="news-card-body">
+            <div class="news-tag">Light Division</div>
+            <h3 class="news-title">The Light Division: "Beauty and Unbearable in Equal Measure"</h3>
+            <p class="news-excerpt">Speed, spacing, and plays that feel like someone planned them — until someone gets hit and the plan becomes "survive."</p>
+            <div class="news-meta">Division Preview · Light</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- DIVISIONS OVERVIEW -->
+  <section class="page-section" style="background: var(--bg-mid); padding: 48px 0;">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">The <span class="accent">Six Divisions</span></h2>
+        <a href="divisions.html" class="section-link">Full Division Info →</a>
+      </div>
+      <div style="display:grid; grid-template-columns: repeat(3,1fr); gap:16px;">
+
+        <a href="divisions.html#classic" style="text-decoration:none;">
+          <div class="news-card" style="border-left: 4px solid var(--classic-color);">
+            <div class="news-card-body">
+              <span class="news-tag" style="color:var(--classic-color);">Classic Division</span>
+              <h3 class="news-title">The Empire's Handshake</h3>
+              <p class="news-excerpt">Altdorf Falcons · Bilbali Bengals · Clevehand Browns · St Lauria Glams · New Norn Giants</p>
+              <p class="text-muted mt-8" style="font-size:12px;">Familiar races, big banners, clean storylines — until the first drive gets ugly.</p>
+            </div>
+          </div>
+        </a>
+
+        <a href="divisions.html#light" style="text-decoration:none;">
+          <div class="news-card" style="border-left: 4px solid var(--light-color);">
+            <div class="news-card-body">
+              <span class="news-tag" style="color:var(--light-color);">Light Division</span>
+              <h3 class="news-title">Grace Under Fire</h3>
+              <p class="news-excerpt">Phil Ad Elfia Eagles · Tiranoc Titans · Amazonia Cardiacs · Tilean Bay Buccaneers · Los Anguille Chargers</p>
+              <p class="text-muted mt-8" style="font-size:12px;">Speed, tactics, timing. This is where coaching matters — until someone gets hit.</p>
+            </div>
+          </div>
+        </a>
+
+        <a href="divisions.html#stone" style="text-decoration:none;">
+          <div class="news-card" style="border-left: 4px solid var(--stone-color);">
+            <div class="news-card-body">
+              <span class="news-tag" style="color:var(--stone-color);">Stone Division</span>
+              <h3 class="news-title">Maximum Violence</h3>
+              <p class="news-excerpt">Badland Raiders · Hzzz-Town Hexoatls · Buffalo Kills · New Goreleans Taints · Midfjord Vikings</p>
+              <p class="text-muted mt-8" style="font-size:12px;">Heavy, loud, proud of being unkind. The division that believes the forward pass is a cry for help.</p>
+            </div>
+          </div>
+        </a>
+
+        <a href="divisions.html#death" style="text-decoration:none;">
+          <div class="news-card" style="border-left: 4px solid var(--death-color);">
+            <div class="news-card-body">
+              <span class="news-tag" style="color:var(--death-color);">Death Division</span>
+              <h3 class="news-title">The Midnight Block</h3>
+              <p class="news-excerpt">Bonyshore Gravens · Delver Bone Co. · San Fangsisco Bloody Diners · Ne-Hek-Ro Bairns · Green Bay Pukers</p>
+              <p class="text-muted mt-8" style="font-size:12px;">Unnatural teams, unnatural stamina. Teams winning by waiting — and by outlasting.</p>
+            </div>
+          </div>
+        </a>
+
+        <a href="divisions.html#jester" style="text-decoration:none;">
+          <div class="news-card" style="border-left: 4px solid var(--jester-color);">
+            <div class="news-card-body">
+              <span class="news-tag" style="color:var(--jester-color);">Jester Division</span>
+              <h3 class="news-title">Chaos, Snacks &amp; Surprises</h3>
+              <p class="news-excerpt">Chlorophyllia Planters · Gristle City Chiefs · Hobbiton Gourmanders · U-Stone Oilers · Deathrok Liers</p>
+              <p class="text-muted mt-8" style="font-size:12px;">The outcomes that make you check if the ball is cursed. Comedy, but the injuries are still real.</p>
+            </div>
+          </div>
+        </a>
+
+        <a href="divisions.html#vile" style="text-decoration:none;">
+          <div class="news-card" style="border-left: 4px solid var(--vile-color);">
+            <div class="news-card-body">
+              <span class="news-tag" style="color:var(--vile-color);">Vile Division</span>
+              <h3 class="news-title">The Security-Budget Division</h3>
+              <p class="news-excerpt">New Estalia Ratriots · Peak 8 Stealers · Maiming Dolphins · Dark Land Cowboys · Sartosa Shearhawks</p>
+              <p class="text-muted mt-8" style="font-size:12px;">"Don't bring valuables on away games." Where the phrase 'spirit of the rules' goes to die.</p>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- STANDINGS PREVIEW -->
+  <section class="page-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Division <span class="accent">Standings</span></h2>
+        <a href="standings.html" class="section-link">Full Standings →</a>
+      </div>
+      <div class="standings-section">
+
+        <!-- Classic -->
+        <div class="division-standing">
+          <div class="division-standing-header">
+            <div class="div-color-bar" style="background:var(--classic-color)"></div>
+            <h3>Classic Division</h3>
+          </div>
+          <table class="standings-table">
+            <thead><tr><th>Team</th><th>W</th><th>D</th><th>L</th><th>TD</th></tr></thead>
+            <tbody>
+              <tr><td><div class="team-cell"><img src="images/image13.png" class="team-logo-sm" alt=""><a href="teams/altdorf-falcons.html" class="team-name-link">Altdorf Falcons</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image28.png" class="team-logo-sm" alt=""><a href="teams/bilbali-bengals.html" class="team-name-link">Bilbali Bengals</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image30.png" class="team-logo-sm" alt=""><a href="teams/clevehand-browns.html" class="team-name-link">Clevehand Browns</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image51.png" class="team-logo-sm" alt=""><a href="teams/st-lauria-glams.html" class="team-name-link">St Lauria Glams</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image27.png" class="team-logo-sm" alt=""><a href="teams/new-norn-giants.html" class="team-name-link">New Norn Giants</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Light -->
+        <div class="division-standing">
+          <div class="division-standing-header">
+            <div class="div-color-bar" style="background:var(--light-color)"></div>
+            <h3>Light Division</h3>
+          </div>
+          <table class="standings-table">
+            <thead><tr><th>Team</th><th>W</th><th>D</th><th>L</th><th>TD</th></tr></thead>
+            <tbody>
+              <tr><td><div class="team-cell"><img src="images/image38.png" class="team-logo-sm" alt=""><a href="teams/amazonia-cardiacs.html" class="team-name-link">Amazonia Cardiacs</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image46.png" class="team-logo-sm" alt=""><a href="teams/phil-eagles.html" class="team-name-link">Phil Ad Elfia Eagles</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image54.png" class="team-logo-sm" alt=""><a href="teams/tiranoc-titans.html" class="team-name-link">Tiranoc Titans</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image45.png" class="team-logo-sm" alt=""><a href="teams/tilean-buccaneers.html" class="team-name-link">Tilean Bay Buccaneers</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image8.png" class="team-logo-sm" alt=""><a href="teams/los-chargers.html" class="team-name-link">Los Anguille Chargers</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Stone -->
+        <div class="division-standing">
+          <div class="division-standing-header">
+            <div class="div-color-bar" style="background:var(--stone-color)"></div>
+            <h3>Stone Division</h3>
+          </div>
+          <table class="standings-table">
+            <thead><tr><th>Team</th><th>W</th><th>D</th><th>L</th><th>TD</th></tr></thead>
+            <tbody>
+              <tr><td><div class="team-cell"><img src="images/image56.png" class="team-logo-sm" alt=""><a href="teams/badland-raiders.html" class="team-name-link">Badland Raiders</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image11.png" class="team-logo-sm" alt=""><a href="teams/hzzz-hexoatls.html" class="team-name-link">Hzzz-Town Hexoatls</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image29.png" class="team-logo-sm" alt=""><a href="teams/buffalo-kills.html" class="team-name-link">Buffalo Kills</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image50.png" class="team-logo-sm" alt=""><a href="teams/new-goreleans-taints.html" class="team-name-link">New Goreleans Taints</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image29.png" class="team-logo-sm" alt=""><a href="teams/midfjord-vikings.html" class="team-name-link">Midfjord Vikings</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Death -->
+        <div class="division-standing">
+          <div class="division-standing-header">
+            <div class="div-color-bar" style="background:var(--death-color)"></div>
+            <h3>Death Division</h3>
+          </div>
+          <table class="standings-table">
+            <thead><tr><th>Team</th><th>W</th><th>D</th><th>L</th><th>TD</th></tr></thead>
+            <tbody>
+              <tr><td><div class="team-cell"><img src="images/image4.png" class="team-logo-sm" alt=""><a href="teams/bonyshore-gravens.html" class="team-name-link">Bonyshore Gravens</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image9.png" class="team-logo-sm" alt=""><a href="teams/delver-bone.html" class="team-name-link">Delver Bone Co.</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image23.png" class="team-logo-sm" alt=""><a href="teams/san-fangsisco.html" class="team-name-link">San Fangsisco Bloody Diners</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image24.png" class="team-logo-sm" alt=""><a href="teams/nehekro-bairns.html" class="team-name-link">Ne-Hek-Ro Bairns</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image37.png" class="team-logo-sm" alt=""><a href="teams/green-bay-pukers.html" class="team-name-link">Green Bay Pukers</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Jester -->
+        <div class="division-standing">
+          <div class="division-standing-header">
+            <div class="div-color-bar" style="background:var(--jester-color)"></div>
+            <h3>Jester Division</h3>
+          </div>
+          <table class="standings-table">
+            <thead><tr><th>Team</th><th>W</th><th>D</th><th>L</th><th>TD</th></tr></thead>
+            <tbody>
+              <tr><td><div class="team-cell"><img src="images/image43.png" class="team-logo-sm" alt=""><a href="teams/chloro-planters.html" class="team-name-link">Chlorophyllia Planters</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image44.png" class="team-logo-sm" alt=""><a href="teams/gristle-chiefs.html" class="team-name-link">Gristle City Chiefs</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image47.png" class="team-logo-sm" alt=""><a href="teams/hobbiton-gourmanders.html" class="team-name-link">Hobbiton Gourmanders</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image48.png" class="team-logo-sm" alt=""><a href="teams/ustone-oilers.html" class="team-name-link">U-Stone Oilers</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image49.png" class="team-logo-sm" alt=""><a href="teams/deathrok-liers.html" class="team-name-link">Deathrok Liers</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Vile -->
+        <div class="division-standing">
+          <div class="division-standing-header">
+            <div class="div-color-bar" style="background:var(--vile-color)"></div>
+            <h3>Vile Division</h3>
+          </div>
+          <table class="standings-table">
+            <thead><tr><th>Team</th><th>W</th><th>D</th><th>L</th><th>TD</th></tr></thead>
+            <tbody>
+              <tr><td><div class="team-cell"><img src="images/image35.png" class="team-logo-sm" alt=""><a href="teams/maiming-dolphins.html" class="team-name-link">Maiming Dolphins</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image36.png" class="team-logo-sm" alt=""><a href="teams/darkland-cowboys.html" class="team-name-link">Dark Land Cowboys</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image31.png" class="team-logo-sm" alt=""><a href="teams/estalia-ratriots.html" class="team-name-link">New Estalia Ratriots</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image33.png" class="team-logo-sm" alt=""><a href="teams/peak8-stealers.html" class="team-name-link">Peak 8 Stealers</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr><td><div class="team-cell"><img src="images/image40.png" class="team-logo-sm" alt=""><a href="teams/sartosa-shearhawks.html" class="team-name-link">Sartosa Shearhawks</a></div></td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LORE TEASER -->
+  <section class="page-section" style="background: var(--bg-mid); padding: 48px 0;">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">From the <span class="accent">Commentary Booth</span></h2>
+        <a href="lore.html" class="section-link">Full Archive →</a>
+      </div>
+      <div class="lore-card">
+        <blockquote>
+          "The spirit survives. It always does. But it gets… channeled."
+        </blockquote>
+        <div style="margin-top:20px;">
+          <div class="commentator-line">
+            <span class="commentator-name">FIRST COMMENTATOR</span>
+            <span class="commentator-text">"And then they'll learn the new names. Because people don't love names. They love stories. And stories go where the blood goes."</span>
+          </div>
+          <div class="commentator-line">
+            <span class="commentator-name">SECOND COMMENTATOR</span>
+            <span class="commentator-text">"We came into today thinking we were watching a game. It turns out we were watching the end of an era."</span>
+          </div>
+          <div class="commentator-line">
+            <span class="commentator-name">FIRST COMMENTATOR</span>
+            <span class="commentator-text">"And the beginning of whatever comes next."</span>
+          </div>
+        </div>
+        <div style="margin-top:16px;">
+          <a href="lore.html" class="btn btn-outline" style="font-size:11px;">Read the Full Story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="main-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h2>NBBA</h2>
+        <p>The New Blood Bowl Alliance. Six divisions. Thirty teams. Thirteen regular season games. One chance at the NBBA Finals. Blood Bowl, reborn under lock and rune-light.</p>
+        <p class="footer-disclaimer">Blood Bowl is a registered trademark of Games Workshop Ltd. The NBBA is a fictional fan-made fantasy league. No goblins, halflings, or referees were harmed in the making of this website. Several were inconvenienced.</p>
+      </div>
+      <div class="footer-col">
+        <h3>The League</h3>
+        <ul>
+          <li><a href="lore.html">League Origins</a></li>
+          <li><a href="divisions.html">Divisions</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li><a href="standings.html">Standings</a></li>
+          <li><a href="teams.html">All Teams</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Divisions</h3>
+        <ul>
+          <li><a href="divisions.html#classic">Classic</a></li>
+          <li><a href="divisions.html#light">Light</a></li>
+          <li><a href="divisions.html#stone">Stone</a></li>
+          <li><a href="divisions.html#death">Death</a></li>
+          <li><a href="divisions.html#jester">Jester</a></li>
+          <li><a href="divisions.html#vile">Vile</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>BBTV Coverage</h3>
+        <ul>
+          <li><a href="lore.html#combine">The Combine</a></li>
+          <li><a href="lore.html#formation">League Formation</a></li>
+          <li><a href="lore.html#sportsbeat">Sportsbeat Live</a></li>
+          <li><a href="lore.html#dolts">Infirmarypolis Dolts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© Season 1 — New Blood Bowl Alliance</span>
+      <span>Broadcast by BBTV · Managed by Stevil Stabball · Survived by Most</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

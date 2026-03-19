@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teams — NBBA</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="ticker-banner">
+  <div class="ticker-label">NBBA LIVE</div>
+  <div class="ticker-content">
+    <span class="ticker-item">30 TEAMS · 6 DIVISIONS · 1 NBBA FINALS <span>•</span></span>
+    <span class="ticker-item">CLASSIC DIVISION — Empire Unity guaranteed, chaos not excluded <span>•</span></span>
+    <span class="ticker-item">DEATH DIVISION insurance: apply early, coverage varies by undead status <span>•</span></span>
+    <span class="ticker-item">JESTER DIVISION — Gristle City Chiefs: "We are a small team. Like halfling. Same vibe." <span>•</span></span>
+    <span class="ticker-item">VILE DIVISION away games: travel insurance mandatory, refunds not available <span>•</span></span>
+  </div>
+</div>
+
+<nav class="main-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-shield">N</div>
+      <div class="nav-logo-text">
+        <span class="league-name">NBBA</span>
+        <span class="league-sub">New Blood Bowl Alliance</span>
+      </div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="teams.html" class="active">Teams ▾</a>
+        <div class="dropdown">
+          <div class="div-header">Classic Division</div>
+          <a href="teams/altdorf-falcons.html">Altdorf Falcons</a>
+          <a href="teams/bilbali-bengals.html">Bilbali Bengals</a>
+          <a href="teams/clevehand-browns.html">Clevehand Browns</a>
+          <a href="teams/st-lauria-glams.html">St Lauria Glams</a>
+          <a href="teams/new-norn-giants.html">New Norn Giants</a>
+          <div class="div-header">Light Division</div>
+          <a href="teams/phil-eagles.html">Phil Ad Elfia Eagles</a>
+          <a href="teams/tiranoc-titans.html">Tiranoc Titans</a>
+          <a href="teams/amazonia-cardiacs.html">Amazonia Cardiacs</a>
+          <a href="teams/tilean-buccaneers.html">Tilean Bay Buccaneers</a>
+          <a href="teams/los-chargers.html">Los Anguille Chargers</a>
+          <div class="div-header">Stone Division</div>
+          <a href="teams/badland-raiders.html">Badland Raiders</a>
+          <a href="teams/hzzz-hexoatls.html">Hzzz-Town Hexoatls</a>
+          <a href="teams/buffalo-kills.html">Buffalo Kills</a>
+          <a href="teams/new-goreleans-taints.html">New Goreleans Taints</a>
+          <a href="teams/midfjord-vikings.html">Midfjord Vikings</a>
+          <div class="div-header">Death Division</div>
+          <a href="teams/bonyshore-gravens.html">Bonyshore Gravens</a>
+          <a href="teams/delver-bone.html">Delver Bone Co.</a>
+          <a href="teams/san-fangsisco.html">San Fangsisco Bloody Diners</a>
+          <a href="teams/nehekro-bairns.html">Ne-Hek-Ro Bairns</a>
+          <a href="teams/green-bay-pukers.html">Green Bay Pukers</a>
+          <div class="div-header">Jester Division</div>
+          <a href="teams/chloro-planters.html">Chlorophyllia Planters</a>
+          <a href="teams/gristle-chiefs.html">Gristle City Chiefs</a>
+          <a href="teams/hobbiton-gourmanders.html">Hobbiton Gourmanders</a>
+          <a href="teams/ustone-oilers.html">U-Stone Oilers</a>
+          <a href="teams/deathrok-liers.html">Deathrok Liers</a>
+          <div class="div-header">Vile Division</div>
+          <a href="teams/estalia-ratriots.html">New Estalia Ratriots</a>
+          <a href="teams/peak8-stealers.html">Peak 8 Stealers</a>
+          <a href="teams/maiming-dolphins.html">Maiming Dolphins</a>
+          <a href="teams/darkland-cowboys.html">Dark Land Cowboys</a>
+          <a href="teams/sartosa-shearhawks.html">Sartosa Shearhawks</a>
+        </div>
+      </li>
+      <li><a href="schedule.html">Schedule</a></li>
+      <li><a href="standings.html">Standings</a></li>
+      <li><a href="divisions.html">Divisions</a></li>
+      <li><a href="lore.html">Lore</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> <span>›</span> Teams</div>
+    <h1>All <span class="text-gold">Teams</span></h1>
+    <p>30 franchises. 6 divisions. Every race, every style, every possible way to lose a tooth.</p>
+  </div>
+</div>
+
+<main>
+  <div class="container" style="padding-top:40px; padding-bottom:60px;">
+
+    <!-- CLASSIC DIVISION -->
+    <div id="classic" style="margin-bottom:48px;">
+      <div style="display:flex; align-items:center; gap:14px; margin-bottom:20px; padding-bottom:12px; border-bottom: 2px solid var(--classic-color);">
+        <div style="width:8px;height:40px;background:var(--classic-color);border-radius:2px;"></div>
+        <div>
+          <h2 style="font-size:26px;font-weight:900;text-transform:uppercase;letter-spacing:2px;color:var(--classic-color);">Classic Division</h2>
+          <p style="font-size:13px;color:var(--text-muted);">Familiar races, big banners, clean storylines — until the first drive gets ugly.</p>
+        </div>
+        <a href="divisions.html#classic" class="btn btn-outline" style="margin-left:auto;font-size:11px;">Division Info</a>
+      </div>
+      <div class="teams-grid">
+        <a href="teams/altdorf-falcons.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--classic-color);"></div>
+          <img src="images/image13.png" class="team-card-img" alt="Altdorf Falcons">
+          <div class="team-card-body">
+            <div class="team-card-name">Altdorf Falcons</div>
+            <div class="team-card-race">Old World Alliance</div>
+            <div class="team-card-record text-gold">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/bilbali-bengals.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--classic-color);"></div>
+          <img src="images/image28.png" class="team-card-img" alt="Bilbali Bengals">
+          <div class="team-card-body">
+            <div class="team-card-name">Bilbali Bengals</div>
+            <div class="team-card-race">Human</div>
+            <div class="team-card-record text-gold">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/clevehand-browns.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--classic-color);"></div>
+          <img src="images/image30.png" class="team-card-img" alt="Clevehand Browns">
+          <div class="team-card-body">
+            <div class="team-card-name">Clevehand Browns</div>
+            <div class="team-card-race">Orc</div>
+            <div class="team-card-record text-gold">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/st-lauria-glams.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--classic-color);"></div>
+          <img src="images/image51.png" class="team-card-img" alt="St Lauria Glams">
+          <div class="team-card-body">
+            <div class="team-card-name">St Lauria Glams</div>
+            <div class="team-card-race">Elven Union</div>
+            <div class="team-card-record text-gold">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/new-norn-giants.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--classic-color);"></div>
+          <img src="images/image27.png" class="team-card-img" alt="New Norn Giants">
+          <div class="team-card-body">
+            <div class="team-card-name">New Norn Giants</div>
+            <div class="team-card-race">Dwarf</div>
+            <div class="team-card-record text-gold">0-0-0</div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- LIGHT DIVISION -->
+    <div id="light" style="margin-bottom:48px;">
+      <div style="display:flex; align-items:center; gap:14px; margin-bottom:20px; padding-bottom:12px; border-bottom: 2px solid var(--light-color);">
+        <div style="width:8px;height:40px;background:var(--light-color);border-radius:2px;"></div>
+        <div>
+          <h2 style="font-size:26px;font-weight:900;text-transform:uppercase;letter-spacing:2px;color:var(--light-color);">Light Division</h2>
+          <p style="font-size:13px;color:var(--text-muted);">Speed, tactics, timing. Beautiful and unbearable in equal measure.</p>
+        </div>
+        <a href="divisions.html#light" class="btn btn-outline" style="margin-left:auto;font-size:11px;border-color:var(--light-color);color:var(--light-color);">Division Info</a>
+      </div>
+      <div class="teams-grid">
+        <a href="teams/phil-eagles.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--light-color);"></div>
+          <img src="images/image46.png" class="team-card-img" alt="Phil Ad Elfia Eagles">
+          <div class="team-card-body">
+            <div class="team-card-name">Phil Ad Elfia Eagles</div>
+            <div class="team-card-race">Wood Elf</div>
+            <div class="team-card-record" style="color:var(--light-color);">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/tiranoc-titans.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--light-color);"></div>
+          <img src="images/image54.png" class="team-card-img" alt="Tiranoc Titans">
+          <div class="team-card-body">
+            <div class="team-card-name">Tiranoc Titans</div>
+            <div class="team-card-race">High Elf</div>
+            <div class="team-card-record" style="color:var(--light-color);">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/amazonia-cardiacs.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--light-color);"></div>
+          <img src="images/image38.png" class="team-card-img" alt="Amazonia Cardiacs">
+          <div class="team-card-body">
+            <div class="team-card-name">Amazonia Cardiacs</div>
+            <div class="team-card-race">Amazon</div>
+            <div class="team-card-record" style="color:var(--light-color);">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/tilean-buccaneers.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--light-color);"></div>
+          <img src="images/image45.png" class="team-card-img" alt="Tilean Bay Buccaneers">
+          <div class="team-card-body">
+            <div class="team-card-name">Tilean Bay Buccaneers</div>
+            <div class="team-card-race">Imperial Nobility</div>
+            <div class="team-card-record" style="color:var(--light-color);">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/los-chargers.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--light-color);"></div>
+          <img src="images/image8.png" class="team-card-img" alt="Los Anguille Chargers">
+          <div class="team-card-body">
+            <div class="team-card-name">Los Anguille Chargers</div>
+            <div class="team-card-race">Bretonnian</div>
+            <div class="team-card-record" style="color:var(--light-color);">0-0-0</div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- STONE DIVISION -->
+    <div id="stone" style="margin-bottom:48px;">
+      <div style="display:flex; align-items:center; gap:14px; margin-bottom:20px; padding-bottom:12px; border-bottom: 2px solid var(--stone-color);">
+        <div style="width:8px;height:40px;background:var(--stone-color);border-radius:2px;"></div>
+        <div>
+          <h2 style="font-size:26px;font-weight:900;text-transform:uppercase;letter-spacing:2px;color:var(--stone-color);">Stone Division</h2>
+          <p style="font-size:13px;color:var(--text-muted);">Maximum violence. The division that believes the forward pass is a cry for help.</p>
+        </div>
+        <a href="divisions.html#stone" class="btn btn-outline" style="margin-left:auto;font-size:11px;border-color:var(--stone-color);color:var(--stone-color);">Division Info</a>
+      </div>
+      <div class="teams-grid">
+        <a href="teams/badland-raiders.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--stone-color);"></div>
+          <img src="images/image56.png" class="team-card-img" alt="Badland Raiders">
+          <div class="team-card-body">
+            <div class="team-card-name">Badland Raiders</div>
+            <div class="team-card-race">Black Orc</div>
+            <div class="team-card-record" style="color:var(--stone-color);">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/hzzz-hexoatls.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--stone-color);"></div>
+          <img src="images/image11.png" class="team-card-img" alt="Hzzz-Town Hexoatls">
+          <div class="team-card-body">
+            <div class="team-card-name">Hzzz-Town Hexoatls</div>
+            <div class="team-card-race">Lizardmen</div>
+            <div class="team-card-record" style="color:var(--stone-color);">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/buffalo-kills.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--stone-color);"></div>
+          <img src="images/image29.png" class="team-card-img" alt="Buffalo Kills">
+          <div class="team-card-body">
+            <div class="team-card-name">Buffalo Kills</div>
+            <div class="team-card-race">Chaos Chosen</div>
+            <div class="team-card-record" style="color:var(--stone-color);">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/new-goreleans-taints.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--stone-color);"></div>
+          <img src="images/image50.png" class="team-card-img" alt="New Goreleans Taints">
+          <div class="team-card-body">
+            <div class="team-card-name">New Goreleans Taints</div>
+            <div class="team-card-race">Khorne</div>
+            <div class="team-card-record" style="color:var(--stone-color);">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/midfjord-vikings.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--stone-color);"></div>
+          <img src="images/image2.png" class="team-card-img" alt="Midfjord Vikings">
+          <div class="team-card-body">
+            <div class="team-card-name">Midfjord Vikings</div>
+            <div class="team-card-race">Norse</div>
+            <div class="team-card-record" style="color:var(--stone-color);">0-0-0</div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- DEATH DIVISION -->
+    <div id="death" style="margin-bottom:48px;">
+      <div style="display:flex; align-items:center; gap:14px; margin-bottom:20px; padding-bottom:12px; border-bottom: 2px solid var(--death-color);">
+        <div style="width:8px;height:40px;background:var(--death-color);border-radius:2px;"></div>
+        <div>
+          <h2 style="font-size:26px;font-weight:900;text-transform:uppercase;letter-spacing:2px;color:var(--death-color);">Death Division</h2>
+          <p style="font-size:13px;color:var(--text-muted);">The midnight block. Teams winning by waiting — and by outlasting everything.</p>
+        </div>
+        <a href="divisions.html#death" class="btn btn-outline" style="margin-left:auto;font-size:11px;border-color:var(--death-color);color:var(--death-color);">Division Info</a>
+      </div>
+      <div class="teams-grid">
+        <a href="teams/bonyshore-gravens.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--death-color);"></div>
+          <img src="images/image4.png" class="team-card-img" alt="Bonyshore Gravens">
+          <div class="team-card-body">
+            <div class="team-card-name">Bonyshore Gravens</div>
+            <div class="team-card-race">Necromantic</div>
+            <div class="team-card-record" style="color:var(--death-color);">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/delver-bone.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--death-color);"></div>
+          <img src="images/image9.png" class="team-card-img" alt="Delver Bone Co.">
+          <div class="team-card-body">
+            <div class="team-card-name">Delver Bone Co.</div>
+            <div class="team-card-race">Undead</div>
+            <div class="team-card-record" style="color:var(--death-color);">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/san-fangsisco.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--death-color);"></div>
+          <img src="images/image23.png" class="team-card-img" alt="San Fangsisco Bloody Diners">
+          <div class="team-card-body">
+            <div class="team-card-name">San Fangsisco Bloody Diners</div>
+            <div class="team-card-race">Vampire</div>
+            <div class="team-card-record" style="color:var(--death-color);">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/nehekro-bairns.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--death-color);"></div>
+          <img src="images/image24.png" class="team-card-img" alt="Ne-Hek-Ro Bairns">
+          <div class="team-card-body">
+            <div class="team-card-name">Ne-Hek-Ro Bairns</div>
+            <div class="team-card-race">Tomb Kings</div>
+            <div class="team-card-record" style="color:var(--death-color);">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/green-bay-pukers.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--death-color);"></div>
+          <img src="images/image37.png" class="team-card-img" alt="Green Bay Pukers">
+          <div class="team-card-body">
+            <div class="team-card-name">Green Bay Pukers</div>
+            <div class="team-card-race">Nurgle</div>
+            <div class="team-card-record" style="color:var(--death-color);">0-0-0</div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- JESTER DIVISION -->
+    <div id="jester" style="margin-bottom:48px;">
+      <div style="display:flex; align-items:center; gap:14px; margin-bottom:20px; padding-bottom:12px; border-bottom: 2px solid var(--jester-color);">
+        <div style="width:8px;height:40px;background:var(--jester-color);border-radius:2px;"></div>
+        <div>
+          <h2 style="font-size:26px;font-weight:900;text-transform:uppercase;letter-spacing:2px;color:var(--jester-color);">Jester Division</h2>
+          <p style="font-size:13px;color:var(--text-muted);">Chaos, snacks, and outcomes that make you check if the ball is cursed.</p>
+        </div>
+        <a href="divisions.html#jester" class="btn btn-outline" style="margin-left:auto;font-size:11px;border-color:var(--jester-color);color:var(--jester-color);">Division Info</a>
+      </div>
+      <div class="teams-grid">
+        <a href="teams/chloro-planters.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--jester-color);"></div>
+          <img src="images/image43.png" class="team-card-img" alt="Chlorophyllia Planters">
+          <div class="team-card-body">
+            <div class="team-card-name">Chlorophyllia Planters</div>
+            <div class="team-card-race">Gnome</div>
+            <div class="team-card-record" style="color:var(--jester-color);">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/gristle-chiefs.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--jester-color);"></div>
+          <img src="images/image44.png" class="team-card-img" alt="Gristle City Chiefs">
+          <div class="team-card-body">
+            <div class="team-card-name">Gristle City Chiefs</div>
+            <div class="team-card-race">Ogre</div>
+            <div class="team-card-record" style="color:var(--jester-color);">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/hobbiton-gourmanders.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--jester-color);"></div>
+          <img src="images/image47.png" class="team-card-img" alt="Hobbiton Gourmanders">
+          <div class="team-card-body">
+            <div class="team-card-name">Hobbiton Gourmanders</div>
+            <div class="team-card-race">Halfling</div>
+            <div class="team-card-record" style="color:var(--jester-color);">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/ustone-oilers.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--jester-color);"></div>
+          <img src="images/image48.png" class="team-card-img" alt="U-Stone Oilers">
+          <div class="team-card-body">
+            <div class="team-card-name">U-Stone Oilers</div>
+            <div class="team-card-race">Snotling</div>
+            <div class="team-card-record" style="color:var(--jester-color);">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/deathrok-liers.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--jester-color);"></div>
+          <img src="images/image49.png" class="team-card-img" alt="Deathrok Liers">
+          <div class="team-card-body">
+            <div class="team-card-name">Deathrok Liers</div>
+            <div class="team-card-race">Goblin</div>
+            <div class="team-card-record" style="color:var(--jester-color);">0-0-0</div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- VILE DIVISION -->
+    <div id="vile" style="margin-bottom:48px;">
+      <div style="display:flex; align-items:center; gap:14px; margin-bottom:20px; padding-bottom:12px; border-bottom: 2px solid var(--vile-color);">
+        <div style="width:8px;height:40px;background:var(--vile-color);border-radius:2px;"></div>
+        <div>
+          <h2 style="font-size:26px;font-weight:900;text-transform:uppercase;letter-spacing:2px;color:var(--vile-color);">Vile Division</h2>
+          <p style="font-size:13px;color:var(--text-muted);">"Don't bring valuables on away games." The security-budget division.</p>
+        </div>
+        <a href="divisions.html#vile" class="btn btn-outline" style="margin-left:auto;font-size:11px;border-color:var(--vile-color);color:var(--vile-color);">Division Info</a>
+      </div>
+      <div class="teams-grid">
+        <a href="teams/estalia-ratriots.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--vile-color);"></div>
+          <img src="images/image31.png" class="team-card-img" alt="New Estalia Ratriots">
+          <div class="team-card-body">
+            <div class="team-card-name">New Estalia Ratriots</div>
+            <div class="team-card-race">Skaven</div>
+            <div class="team-card-record" style="color:var(--vile-color);">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/peak8-stealers.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--vile-color);"></div>
+          <img src="images/image33.png" class="team-card-img" alt="Peak 8 Stealers">
+          <div class="team-card-body">
+            <div class="team-card-name">Peak 8 Stealers</div>
+            <div class="team-card-race">Underworld</div>
+            <div class="team-card-record" style="color:var(--vile-color);">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/maiming-dolphins.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--vile-color);"></div>
+          <img src="images/image35.png" class="team-card-img" alt="Maiming Dolphins">
+          <div class="team-card-body">
+            <div class="team-card-name">Maiming Dolphins</div>
+            <div class="team-card-race">Dark Elf</div>
+            <div class="team-card-record" style="color:var(--vile-color);">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/darkland-cowboys.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--vile-color);"></div>
+          <img src="images/image36.png" class="team-card-img" alt="Dark Land Cowboys">
+          <div class="team-card-body">
+            <div class="team-card-name">Dark Land Cowboys</div>
+            <div class="team-card-race">Chaos Dwarf</div>
+            <div class="team-card-record" style="color:var(--vile-color);">0-0-0</div>
+          </div>
+        </a>
+        <a href="teams/sartosa-shearhawks.html" class="team-card">
+          <div class="team-card-banner" style="background:var(--vile-color);"></div>
+          <img src="images/image40.png" class="team-card-img" alt="Sartosa Shearhawks">
+          <div class="team-card-body">
+            <div class="team-card-name">Sartosa Shearhawks</div>
+            <div class="team-card-race">Chaos Renegades</div>
+            <div class="team-card-record" style="color:var(--vile-color);">0-0-0</div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- SPECIAL: INFIRMARYPOLIS DOLTS -->
+    <div style="margin-bottom:48px; background: var(--bg-card); border: 1px solid var(--border); border-radius:6px; padding:24px;">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:16px;">
+        <div style="width:8px;height:40px;background:#aaaacc;border-radius:2px;"></div>
+        <div>
+          <h2 style="font-size:20px;font-weight:900;text-transform:uppercase;letter-spacing:2px;color:#aaaacc;">The Infirmarypolis Dolts</h2>
+          <p style="font-size:13px;color:var(--text-muted);">Special status — Non-official NBBA franchise. Plays in the heart.</p>
+        </div>
+      </div>
+      <p style="color:var(--text-secondary);font-size:14px;line-height:1.7;max-width:800px;">The Infirmarypolis Dolts are not officially in the NBBA. They are a team of retired, injured, and otherwise sidelined players at the Infirmary care institution, maintained by Dean Falden through a regime of lovingly fabricated schedules, fictional standings, and friendly exhibitions that nobody admits are unofficial. Their special rule: <strong class="text-gold">Irrational Behaviour</strong> — whenever a player takes any action, roll 1D6. On a 1+ they immediately sprint a random number of squares in a random direction, blocking anything in their path. The result does not cause a turnover. It does, however, cause chaos.</p>
+    </div>
+
+  </div>
+</main>
+
+<footer class="main-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© Season 1 — New Blood Bowl Alliance</span>
+      <span><a href="index.html">Home</a> · <a href="schedule.html">Schedule</a> · <a href="standings.html">Standings</a> · <a href="lore.html">Lore</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

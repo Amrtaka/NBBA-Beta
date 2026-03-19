@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Divisions — NBBA</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    .division-section { padding: 56px 0; border-bottom: 1px solid var(--border); }
+    .division-section:last-child { border-bottom: none; }
+    .div-header-row { display:flex; align-items:flex-end; gap:20px; margin-bottom:32px; }
+    .div-title-block h2 { font-size:42px; font-weight:900; text-transform:uppercase; letter-spacing:2px; line-height:1; }
+    .div-title-block p { font-size:15px; color:var(--text-secondary); margin-top:8px; font-style:italic; }
+    .div-teams-roster { display:grid; grid-template-columns:repeat(5,1fr); gap:12px; margin-top:24px; }
+    .div-team-mini { background:var(--bg-card); border:1px solid var(--border); border-radius:4px; overflow:hidden; text-decoration:none; display:block; transition:border-color 0.2s,transform 0.2s; }
+    .div-team-mini:hover { transform:translateY(-2px); }
+    .div-team-mini img { width:100%; height:110px; object-fit:contain; background:var(--bg-dark); padding:10px; }
+    .div-team-mini-body { padding:10px 12px; }
+    .div-team-mini-name { font-size:12px; font-weight:700; color:var(--text-primary); }
+    .div-team-mini-race { font-size:10px; color:var(--text-muted); margin-top:2px; }
+    .div-quote { font-size:17px; font-style:italic; color:var(--text-secondary); border-left:4px solid; padding-left:16px; margin:24px 0; line-height:1.6; }
+    .div-analysis { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:24px; }
+    .analysis-card { background:var(--bg-card); border:1px solid var(--border); border-radius:6px; padding:20px; }
+    .analysis-card h4 { font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; margin-bottom:10px; }
+    .analysis-card p { font-size:13px; color:var(--text-secondary); line-height:1.6; }
+    @media(max-width:900px){ .div-teams-roster{grid-template-columns:repeat(3,1fr);} .div-analysis{grid-template-columns:1fr;} }
+    @media(max-width:600px){ .div-teams-roster{grid-template-columns:repeat(2,1fr);} .div-title-block h2{font-size:28px;} }
+  </style>
+</head>
+<body>
+
+<div class="ticker-banner">
+  <div class="ticker-label">NBBA DIVISIONS</div>
+  <div class="ticker-content">
+    <span class="ticker-item">6 DIVISIONS · 5 TEAMS EACH · 30 FRANCHISES TOTAL <span>•</span></span>
+    <span class="ticker-item">SEASON 1: Classic ↔ Light · Stone ↔ Death · Jester ↔ Vile inter-division pairings <span>•</span></span>
+    <span class="ticker-item">STEVIL STABBALL on division design: "You're not unwanted. You're a theme." <span>•</span></span>
+  </div>
+</div>
+
+<nav class="main-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-shield">N</div>
+      <div class="nav-logo-text">
+        <span class="league-name">NBBA</span>
+        <span class="league-sub">New Blood Bowl Alliance</span>
+      </div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="teams.html">Teams</a></li>
+      <li><a href="schedule.html">Schedule</a></li>
+      <li><a href="standings.html">Standings</a></li>
+      <li><a href="divisions.html" class="active">Divisions</a></li>
+      <li><a href="lore.html">Lore</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> <span>›</span> Divisions</div>
+    <h1>The <span class="text-gold">Six Divisions</span></h1>
+    <p>"They didn't form divisions. They formed compromises. And in Blood Bowl, compromise is just violence with paperwork." — Bromm Grudgeson, BBTV</p>
+  </div>
+</div>
+
+<!-- NAV TABS -->
+<div style="background:var(--bg-mid);border-bottom:1px solid var(--border);position:sticky;top:60px;z-index:100;">
+  <div class="container">
+    <div style="display:flex;gap:0;overflow-x:auto;scrollbar-width:none;">
+      <a href="#classic" style="display:block;padding:14px 20px;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--classic-color);text-decoration:none;border-bottom:2px solid var(--classic-color);white-space:nowrap;">Classic</a>
+      <a href="#light"   style="display:block;padding:14px 20px;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--light-color);text-decoration:none;border-bottom:2px solid transparent;white-space:nowrap;">Light</a>
+      <a href="#stone"   style="display:block;padding:14px 20px;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--stone-color);text-decoration:none;border-bottom:2px solid transparent;white-space:nowrap;">Stone</a>
+      <a href="#death"   style="display:block;padding:14px 20px;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--death-color);text-decoration:none;border-bottom:2px solid transparent;white-space:nowrap;">Death</a>
+      <a href="#jester"  style="display:block;padding:14px 20px;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--jester-color);text-decoration:none;border-bottom:2px solid transparent;white-space:nowrap;">Jester</a>
+      <a href="#vile"    style="display:block;padding:14px 20px;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--vile-color);text-decoration:none;border-bottom:2px solid transparent;white-space:nowrap;">Vile</a>
+    </div>
+  </div>
+</div>
+
+<main>
+  <div class="container">
+
+    <!-- CLASSIC -->
+    <div id="classic" class="division-section">
+      <div class="div-header-row">
+        <div style="width:70px;height:70px;background:linear-gradient(135deg,var(--classic-color),var(--classic-dark));border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0;">⚔</div>
+        <div class="div-title-block">
+          <h2 style="color:var(--classic-color);">Classic Division</h2>
+          <p>"The Empire's handshake. Familiar races, big banners, clean storylines — until the first drive gets ugly."</p>
+        </div>
+        <a href="standings.html" class="btn btn-outline" style="margin-left:auto;border-color:var(--classic-color);color:var(--classic-color);">Standings</a>
+      </div>
+
+      <div class="div-quote" style="border-color:var(--classic-color);">
+        "Classic Division is what the league shows to sponsors who still say 'sportsmanship' without laughing. Games look organised. That's why they hurt more when they fall apart."
+        <div style="margin-top:8px;font-size:12px;color:var(--text-muted);font-style:normal;">— Reginald Quill, Sportsbeat Live</div>
+      </div>
+
+      <div class="div-teams-roster">
+        <a href="teams/altdorf-falcons.html" class="div-team-mini" style="border-top:3px solid var(--classic-color);">
+          <img src="images/image13.png" alt="Altdorf Falcons">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Altdorf Falcons</div><div class="div-team-mini-race">Old World Alliance</div></div>
+        </a>
+        <a href="teams/bilbali-bengals.html" class="div-team-mini" style="border-top:3px solid var(--classic-color);">
+          <img src="images/image28.png" alt="Bilbali Bengals">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Bilbali Bengals</div><div class="div-team-mini-race">Human</div></div>
+        </a>
+        <a href="teams/clevehand-browns.html" class="div-team-mini" style="border-top:3px solid var(--classic-color);">
+          <img src="images/image30.png" alt="Clevehand Browns">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Clevehand Browns</div><div class="div-team-mini-race">Orc</div></div>
+        </a>
+        <a href="teams/st-lauria-glams.html" class="div-team-mini" style="border-top:3px solid var(--classic-color);">
+          <img src="images/image51.png" alt="St Lauria Glams">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">St Lauria Glams</div><div class="div-team-mini-race">Elven Union</div></div>
+        </a>
+        <a href="teams/new-norn-giants.html" class="div-team-mini" style="border-top:3px solid var(--classic-color);">
+          <img src="images/image27.png" alt="New Norn Giants">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">New Norn Giants</div><div class="div-team-mini-race">Dwarf</div></div>
+        </a>
+      </div>
+
+      <div class="div-analysis">
+        <div class="analysis-card">
+          <h4 style="color:var(--classic-color);">Division Identity</h4>
+          <p>The Classic Division is the league's display window — the one you show to the Emperor's court to prove Blood Bowl is a sport and not just organised mayhem with referees. Humans, Dwarfs, Orcs, a lone Elf representative, and Old World Alliance roots give this division its "Empire Unity" branding. The Glams crossed the floor at the Combine for prime broadcast slots. Wise move.</p>
+        </div>
+        <div class="analysis-card">
+          <h4 style="color:var(--classic-color);">Season Preview</h4>
+          <p>Early favorites are the <strong>Altdorf Falcons</strong> — built as a multi-race statement with modern roster construction — and the <strong>New Norn Giants</strong>, who will attempt to turn every matchup into their own grinding, trench-warfare pace. The <strong>St Lauria Glams</strong> are the wildcard: a Glams away game is broadcast like a duel, and every surviving week makes them look divine. Clevehand and Bilbali will fight for third and the wildcard position.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- LIGHT -->
+    <div id="light" class="division-section">
+      <div class="div-header-row">
+        <div style="width:70px;height:70px;background:linear-gradient(135deg,var(--light-color),var(--light-dark));border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0;">✦</div>
+        <div class="div-title-block">
+          <h2 style="color:var(--light-color);">Light Division</h2>
+          <p>"Speed, spacing, tactics, timing. Less piling-on, more positioning. Beautiful and unbearable in equal measure."</p>
+        </div>
+        <a href="standings.html" class="btn btn-outline" style="margin-left:auto;border-color:var(--light-color);color:var(--light-color);">Standings</a>
+      </div>
+
+      <div class="div-quote" style="border-color:var(--light-color);">
+        "This is where you get coaching. You get chess. You get drives that feel like someone planned them. And then someone gets hit and the plan becomes 'survive.'"
+        <div style="margin-top:8px;font-size:12px;color:var(--text-muted);font-style:normal;">— Lysandra Vaneleaf, Sportsbeat Live</div>
+      </div>
+
+      <div class="div-teams-roster">
+        <a href="teams/phil-eagles.html" class="div-team-mini" style="border-top:3px solid var(--light-color);">
+          <img src="images/image46.png" alt="Phil Ad Elfia Eagles">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Phil Ad Elfia Eagles</div><div class="div-team-mini-race">Wood Elf</div></div>
+        </a>
+        <a href="teams/tiranoc-titans.html" class="div-team-mini" style="border-top:3px solid var(--light-color);">
+          <img src="images/image54.png" alt="Tiranoc Titans">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Tiranoc Titans</div><div class="div-team-mini-race">High Elf</div></div>
+        </a>
+        <a href="teams/amazonia-cardiacs.html" class="div-team-mini" style="border-top:3px solid var(--light-color);">
+          <img src="images/image38.png" alt="Amazonia Cardiacs">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Amazonia Cardiacs</div><div class="div-team-mini-race">Amazon</div></div>
+        </a>
+        <a href="teams/tilean-buccaneers.html" class="div-team-mini" style="border-top:3px solid var(--light-color);">
+          <img src="images/image45.png" alt="Tilean Bay Buccaneers">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Tilean Bay Buccaneers</div><div class="div-team-mini-race">Imperial Nobility</div></div>
+        </a>
+        <a href="teams/los-chargers.html" class="div-team-mini" style="border-top:3px solid var(--light-color);">
+          <img src="images/image8.png" alt="Los Anguille Chargers">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Los Anguille Chargers</div><div class="div-team-mini-race">Bretonnian</div></div>
+        </a>
+      </div>
+
+      <div class="div-analysis">
+        <div class="analysis-card">
+          <h4 style="color:var(--light-color);">Division Identity</h4>
+          <p>The Light Division is the "we actually play" story. It formed organically at the Combine — Elves and Amazons gravitating together before anyone made an argument. Two human noble franchises joined on the grounds that "grace looks better beside clumsiness." The division speaks in the language of "proper play," which in Blood Bowl means violence with aesthetics. Fan polls from opening week indicate this will be the most-watched division for first-timers and the most-argued-about for veterans.</p>
+        </div>
+        <div class="analysis-card">
+          <h4 style="color:var(--light-color);">Season Preview</h4>
+          <p>Favorites: <strong>Amazonia Cardiacs</strong> — disciplined in a way skill teams usually aren't, they finish drives — and <strong>Tiranoc Titans</strong>, who win by dictating pace until the opponent spends the whole game chasing shadows. Light Division games look fun until the first turnover. Then they look expensive. Fans will spend nine months arguing about what counts as a foul in this division, and everyone will be right at least once.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STONE -->
+    <div id="stone" class="division-section">
+      <div class="div-header-row">
+        <div style="width:70px;height:70px;background:linear-gradient(135deg,var(--stone-color),var(--stone-dark));border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0;">🪨</div>
+        <div class="div-title-block">
+          <h2 style="color:var(--stone-color);">Stone Division</h2>
+          <p>"Heavy, loud, and proud of being unkind. The division that believes the forward pass is a cry for help."</p>
+        </div>
+        <a href="standings.html" class="btn btn-outline" style="margin-left:auto;border-color:var(--stone-color);color:var(--stone-color);">Standings</a>
+      </div>
+
+      <div class="div-quote" style="border-color:var(--stone-color);">
+        "Maximum violence. You wanted the biggest stage? Here it is. Murder each other until only one of you is left standing, then earn the right to play someone softer in the playoffs."
+        <div style="margin-top:8px;font-size:12px;color:var(--text-muted);font-style:normal;">— Stevil Stabball, NBBA Head of Entertainment</div>
+      </div>
+
+      <div class="div-teams-roster">
+        <a href="teams/badland-raiders.html" class="div-team-mini" style="border-top:3px solid var(--stone-color);">
+          <img src="images/image56.png" alt="Badland Raiders">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Badland Raiders</div><div class="div-team-mini-race">Black Orc</div></div>
+        </a>
+        <a href="teams/hzzz-hexoatls.html" class="div-team-mini" style="border-top:3px solid var(--stone-color);">
+          <img src="images/image11.png" alt="Hzzz-Town Hexoatls">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Hzzz-Town Hexoatls</div><div class="div-team-mini-race">Lizardmen</div></div>
+        </a>
+        <a href="teams/buffalo-kills.html" class="div-team-mini" style="border-top:3px solid var(--stone-color);">
+          <img src="images/image29.png" alt="Buffalo Kills">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Buffalo Kills</div><div class="div-team-mini-race">Chaos Chosen</div></div>
+        </a>
+        <a href="teams/new-goreleans-taints.html" class="div-team-mini" style="border-top:3px solid var(--stone-color);">
+          <img src="images/image50.png" alt="New Goreleans Taints">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">New Goreleans Taints</div><div class="div-team-mini-race">Khorne</div></div>
+        </a>
+        <a href="teams/midfjord-vikings.html" class="div-team-mini" style="border-top:3px solid var(--stone-color);">
+          <img src="images/image2.png" alt="Midfjord Vikings">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Midfjord Vikings</div><div class="div-team-mini-race">Norse</div></div>
+        </a>
+      </div>
+
+      <div class="div-analysis">
+        <div class="analysis-card">
+          <h4 style="color:var(--stone-color);">Division Identity</h4>
+          <p>The Stone Division is where the league stops performing and starts grinding. It was assembled by Stevil Stabball himself at the Combine after pointing at Black Orcs, Lizardmen, Chaos, Khorne, and a sleeping Norse owner and declaring: "Maximum violence." The Midfjord Vikings owner was unconscious in his bread when the paperwork was signed. His agent confirmed the deal the next morning. The division is honest about what it is: heavy, proud, and merciless.</p>
+        </div>
+        <div class="analysis-card">
+          <h4 style="color:var(--stone-color);">Season Preview</h4>
+          <p>Favorites are the <strong>Badland Raiders</strong> — Black Orcs, simple, repeatable, relentless, no drama — and <strong>Hzzz-Town Hexoatls</strong>, who take the middle of the pitch and politely never give it back. A 1–0 Stone Division game can still be a massacre. A 2–1 game can be worse. Stone Division is where you learn if a team actually has depth, or just confidence. The <strong>New Goreleans Taints</strong> are the wildcard: if Khorne finds a reason to score before they kill everyone, they'll be dangerous in the playoffs.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- DEATH -->
+    <div id="death" class="division-section">
+      <div class="div-header-row">
+        <div style="width:70px;height:70px;background:linear-gradient(135deg,var(--death-color),var(--death-dark));border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0;">💀</div>
+        <div class="div-title-block">
+          <h2 style="color:var(--death-color);">Death Division</h2>
+          <p>"The midnight block. Unnatural stamina, and matchups where the usual logic of fatigue, fear, and morale gets complicated."</p>
+        </div>
+        <a href="standings.html" class="btn btn-outline" style="margin-left:auto;border-color:var(--death-color);color:var(--death-color);">Standings</a>
+      </div>
+
+      <div class="div-quote" style="border-color:var(--death-color);">
+        "You can sell it like a nightmare. The Twilight Zone meets sport. Nobody wants to be the gore — but with contracts, the gore becomes a revenue stream."
+        <div style="margin-top:8px;font-size:12px;color:var(--text-muted);font-style:normal;">— Stevil Stabball, NBBA Head of Entertainment</div>
+      </div>
+
+      <div class="div-teams-roster">
+        <a href="teams/bonyshore-gravens.html" class="div-team-mini" style="border-top:3px solid var(--death-color);">
+          <img src="images/image4.png" alt="Bonyshore Gravens">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Bonyshore Gravens</div><div class="div-team-mini-race">Necromantic</div></div>
+        </a>
+        <a href="teams/delver-bone.html" class="div-team-mini" style="border-top:3px solid var(--death-color);">
+          <img src="images/image9.png" alt="Delver Bone Co.">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Delver Bone Co.</div><div class="div-team-mini-race">Undead</div></div>
+        </a>
+        <a href="teams/san-fangsisco.html" class="div-team-mini" style="border-top:3px solid var(--death-color);">
+          <img src="images/image23.png" alt="San Fangsisco Bloody Diners">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">San Fangsisco Bloody Diners</div><div class="div-team-mini-race">Vampire</div></div>
+        </a>
+        <a href="teams/nehekro-bairns.html" class="div-team-mini" style="border-top:3px solid var(--death-color);">
+          <img src="images/image24.png" alt="Ne-Hek-Ro Bairns">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Ne-Hek-Ro Bairns</div><div class="div-team-mini-race">Tomb Kings</div></div>
+        </a>
+        <a href="teams/green-bay-pukers.html" class="div-team-mini" style="border-top:3px solid var(--death-color);">
+          <img src="images/image37.png" alt="Green Bay Pukers">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Green Bay Pukers</div><div class="div-team-mini-race">Nurgle (Remote)</div></div>
+        </a>
+      </div>
+
+      <div class="div-analysis">
+        <div class="analysis-card">
+          <h4 style="color:var(--death-color);">Division Identity</h4>
+          <p>The Death Division was called "the scariest division in sports" by three different interns and one man selling bootleg skull masks in the Combine lobby. The vampire owner sat at every table. Every warm-blooded team left. The Green Bay Pukers are represented by a laptop that the league still can't legally seat at a table without people fleeing. The division runs on patience, inevitability, and the fact that none of its teams get tired in conventional ways.</p>
+        </div>
+        <div class="analysis-card">
+          <h4 style="color:var(--death-color);">Season Preview</h4>
+          <p>Favorites: <strong>Delver Bone Co.</strong> — structured, patient, they turn each game into a slow squeeze — and <strong>Bonyshore Gravens</strong>, who run a professional necromantic machine with genuine corporate branding. Death Division games have fewer "explosive" drives. Instead, you get inevitability. Teams win by waiting. You can be down on the scoreboard and still feel like you're losing the world. The <strong>Green Bay Pukers</strong> are medically unknowable and therefore seeded last until further notice.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- JESTER -->
+    <div id="jester" class="division-section">
+      <div class="div-header-row">
+        <div style="width:70px;height:70px;background:linear-gradient(135deg,var(--jester-color),var(--jester-dark));border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0;">🎭</div>
+        <div class="div-title-block">
+          <h2 style="color:var(--jester-color);">Jester Division</h2>
+          <p>"Entertainment by design. Stunties, tricks, and outcomes that make you check if the ball is cursed."</p>
+        </div>
+        <a href="standings.html" class="btn btn-outline" style="margin-left:auto;border-color:var(--jester-color);color:var(--jester-color);">Standings</a>
+      </div>
+
+      <div class="div-quote" style="border-color:var(--jester-color);">
+        "Jester games are the only ones where a coach can say 'exactly as drawn up' and technically be telling the truth — because nobody remembers what was drawn up."
+        <div style="margin-top:8px;font-size:12px;color:var(--text-muted);font-style:normal;">— Borin Grudgeson, Sportsbeat Live</div>
+      </div>
+
+      <div class="div-teams-roster">
+        <a href="teams/chloro-planters.html" class="div-team-mini" style="border-top:3px solid var(--jester-color);">
+          <img src="images/image43.png" alt="Chlorophyllia Planters">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Chlorophyllia Planters</div><div class="div-team-mini-race">Gnome</div></div>
+        </a>
+        <a href="teams/gristle-chiefs.html" class="div-team-mini" style="border-top:3px solid var(--jester-color);">
+          <img src="images/image44.png" alt="Gristle City Chiefs">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Gristle City Chiefs</div><div class="div-team-mini-race">Ogre</div></div>
+        </a>
+        <a href="teams/hobbiton-gourmanders.html" class="div-team-mini" style="border-top:3px solid var(--jester-color);">
+          <img src="images/image47.png" alt="Hobbiton Gourmanders">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Hobbiton Gourmanders</div><div class="div-team-mini-race">Halfling</div></div>
+        </a>
+        <a href="teams/ustone-oilers.html" class="div-team-mini" style="border-top:3px solid var(--jester-color);">
+          <img src="images/image48.png" alt="U-Stone Oilers">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">U-Stone Oilers</div><div class="div-team-mini-race">Snotling</div></div>
+        </a>
+        <a href="teams/deathrok-liers.html" class="div-team-mini" style="border-top:3px solid var(--jester-color);">
+          <img src="images/image49.png" alt="Deathrok Liers">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Deathrok Liers</div><div class="div-team-mini-race">Goblin</div></div>
+        </a>
+      </div>
+
+      <div class="div-analysis">
+        <div class="analysis-card">
+          <h4 style="color:var(--jester-color);">Division Identity</h4>
+          <p>The Jester Division is the league admitting that small teams need protection from becoming someone else's "recovery week" — while also ensuring nobody gets bored. Goblins insisted they were "basically professionals" and that height was "a social construct." The Gristle City Chiefs Ogre owner claimed they were a stunty team on the grounds that their "decision-making is very small." The Chlorophyllia Planters tree creaked approvingly at everything. This division exists to be unpredictable and to sell concessions.</p>
+        </div>
+        <div class="analysis-card">
+          <h4 style="color:var(--jester-color);">Season Preview</h4>
+          <p>Favourites: <strong>Deathrok Liers</strong> — Goblins, resilient the way cockroaches are resilient, they don't win often but don't go away — and <strong>U-Stone Oilers</strong>, whose pitch-flooding playstyle makes grabbing anything near-impossible. The <strong>Hobbiton Gourmanders</strong> are fan favourites on the "pie economy" platform and have the highest away-game catering ratings in the league. The <strong>Gristle City Chiefs</strong> are nine feet tall with the decision-making of a five-year-old, which in this division makes them a genuine threat.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- VILE -->
+    <div id="vile" class="division-section">
+      <div class="div-header-row">
+        <div style="width:70px;height:70px;background:linear-gradient(135deg,var(--vile-color),var(--vile-dark));border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0;">☠</div>
+        <div class="div-title-block">
+          <h2 style="color:var(--vile-color);">Vile Division</h2>
+          <p>"The security-budget division. Don't bring valuables on away games. Fines are just operating costs."</p>
+        </div>
+        <a href="standings.html" class="btn btn-outline" style="margin-left:auto;border-color:var(--vile-color);color:var(--vile-color);">Standings</a>
+      </div>
+
+      <div class="div-quote" style="border-color:var(--vile-color);">
+        "They'll hate each other. They'll also understand each other. That's worse."
+        <div style="margin-top:8px;font-size:12px;color:var(--text-muted);font-style:normal;">— Bromm Grudgeson, Sportsbeat Live</div>
+      </div>
+
+      <div class="div-teams-roster">
+        <a href="teams/estalia-ratriots.html" class="div-team-mini" style="border-top:3px solid var(--vile-color);">
+          <img src="images/image31.png" alt="New Estalia Ratriots">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">New Estalia Ratriots</div><div class="div-team-mini-race">Skaven</div></div>
+        </a>
+        <a href="teams/peak8-stealers.html" class="div-team-mini" style="border-top:3px solid var(--vile-color);">
+          <img src="images/image33.png" alt="Peak 8 Stealers">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Peak 8 Stealers</div><div class="div-team-mini-race">Underworld</div></div>
+        </a>
+        <a href="teams/maiming-dolphins.html" class="div-team-mini" style="border-top:3px solid var(--vile-color);">
+          <img src="images/image35.png" alt="Maiming Dolphins">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Maiming Dolphins</div><div class="div-team-mini-race">Dark Elf</div></div>
+        </a>
+        <a href="teams/darkland-cowboys.html" class="div-team-mini" style="border-top:3px solid var(--vile-color);">
+          <img src="images/image36.png" alt="Dark Land Cowboys">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Dark Land Cowboys</div><div class="div-team-mini-race">Chaos Dwarf</div></div>
+        </a>
+        <a href="teams/sartosa-shearhawks.html" class="div-team-mini" style="border-top:3px solid var(--vile-color);">
+          <img src="images/image40.png" alt="Sartosa Shearhawks">
+          <div class="div-team-mini-body"><div class="div-team-mini-name">Sartosa Shearhawks</div><div class="div-team-mini-race">Chaos Renegades</div></div>
+        </a>
+      </div>
+
+      <div class="div-analysis">
+        <div class="analysis-card">
+          <h4 style="color:var(--vile-color);">Division Identity</h4>
+          <p>The Vile Division formed through mutual recognition that nobody else wanted any of them, and that was fine by all parties. They weren't seated as friends. They were seated as a coalition of the incompatible, held together by a shared understanding that the rulebook is more of a suggestion. The Skaven rep tried to smile at the Dark Elf rep. The Dark Elf rep smiled back — just enough to be seen, not enough to be trusted. The goblin rep was delighted. That moment defines the division.</p>
+        </div>
+        <div class="analysis-card">
+          <h4 style="color:var(--vile-color);">Season Preview</h4>
+          <p>Favorites: <strong>Maiming Dolphins</strong> — Dark Elves, sharp, efficient, very comfortable in the margins of legality — and <strong>Dark Land Cowboys</strong>, who treat the game like an industry and schedule their fouling in advance. Vile Division games feel like the referee is late to his own decision, and the fans are fine with it because they didn't come for morality. <strong>New Estalia Ratriots</strong> are the wildcard: Skaven speed in a division where everyone expects treachery means the treachery itself becomes predictable, which is somehow worse.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer class="main-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© Season 1 — New Blood Bowl Alliance</span>
+      <span><a href="index.html">Home</a> · <a href="teams.html">Teams</a> · <a href="schedule.html">Schedule</a> · <a href="standings.html">Standings</a></span>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
